@@ -118,192 +118,192 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);min-he
 ════════════════════════════════════════════════════════════════════════ */
 const QS=[
  {
-  "n": 1,
+  "n": "1",
   "name": "Automation",
-  "q": "To what extent is the analytical process automated, including sample preparation, instrumental analysis, and data processing?",
+  "q": "What is the level of automation throughout the analytical process, including sample preparation, instrumental analysis, and data processing?",
   "opts": [
    {
     "lvl": 2,
-    "text": "Fully automated workflow with minimal human intervention (e.g. robotic systems, online analyses etc.)"
+    "text": "Fully automated workflow with minimal human intervention (e.g. robotic systems, online analyses, automated sample preparation)"
    },
    {
     "lvl": 1,
-    "text": "Partially automated (some manual steps remain)"
+    "text": "Partially automated (e.g. automated instrumental analysis with manual sample preparation or data handling)"
    },
    {
     "lvl": 0,
-    "text": "Entirely manual (e.g. classical liquid-liquid extraction, manual SPE)"
+    "text": "Entirely manual (e.g. classical liquid–liquid extraction, manual SPE)"
    }
   ]
  },
  {
-  "n": 2,
+  "n": "2",
   "name": "Miniaturization",
-  "q": "To what extent is the analytical system miniaturized or based on micro-scale or nano-scale technology?",
+  "q": "What is the level of miniaturization of the analytical system, instruments, or components?",
   "opts": [
    {
     "lvl": 2,
-    "text": "Fully miniaturized, uses lab-on-a-chip, sensors, microfluidics, or portable miniaturized system"
+    "text": "Fully miniaturized (e.g. lab-on-a-chip, sensors, microfluidics, or portable miniaturized system)"
    },
    {
     "lvl": 1,
-    "text": "Partially miniaturized, e.g. SPME, MEPS, DLLME for sample preparation, and/or compact or benchtop instruments e.g., compact GC or benchtop mass spectrometers etc."
+    "text": "Partially miniaturized (e.g. SPME, MEPS, DLLME, or compact/benchtop instruments)"
    },
    {
     "lvl": 0,
-    "text": "Conventional large-scale system"
+    "text": "Conventional large-scale system (e.g. conventional laboratory HPLC, GC, or mass spectrometer)"
    }
   ]
  },
  {
-  "n": 3,
-  "name": "Remote & Cloud Control",
-  "q": "To what extent can the method be operated, monitored, and analysed remotely or via cloud connectivity?",
+  "n": "3",
+  "name": "Advanced technologies",
+  "q": "What is the extent of utilization of advanced technologies for analytical sample preparation and analysis?",
   "opts": [
    {
     "lvl": 2,
-    "text": "Fully remote or cloud-controllable; users can operate, monitor, and analyze data from any location in real time."
+    "text": "Fully advanced technologies utilized (e.g. MS/MS, HRMS, advanced sensors)"
    },
    {
     "lvl": 1,
-    "text": "Limited remote access or partial features; some data or control functions are available remotely, but key operations require on-site intervention (e.g., semi-automated GC system with web monitoring)."
+    "text": "Partially advanced technologies (e.g. UHPLC, GC-MS, LC-MS)"
    },
    {
     "lvl": 0,
-    "text": "On-site manual operation only; no digital or network connectivity for remote control or monitoring (e.g. Standalone spectrophotometer or manual titration system without internet or wireless capability)"
+    "text": "Only conventional technologies are used (e.g. manual liquid–liquid extraction, SPE, standard HPLC, UV-Vis spectrophotometer)"
    }
   ]
  },
  {
-  "n": 4,
-  "name": "Digital Tools & AI",
-  "q": "To what extent does the method utilize advanced digital tools, data analytics, or artificial intelligence (AI/ML) for analysis, optimization, or interpretation?",
+  "n": "4",
+  "name": "Digitalization and AI integration",
+  "q": "What is the extent of integration of digital technologies, data analytics, or AI into the analytical workflow?",
   "opts": [
    {
     "lvl": 2,
-    "text": "Fully integrates AI, ML, or advanced digital analytics for prediction, optimization, data interpretation, or automated decision-making. Examples: AI-assisted modeling, predictive algorithms, big data analytics, blockchain-enabled traceability, or software with adaptive learning."
+    "text": "Fully integrates AI or advanced digital analytics (e.g. AI-assisted modeling, predictive algorithms, big-data analytics, blockchain-enabled traceability, in silico prediction)"
    },
    {
     "lvl": 1,
-    "text": "Uses digital or computational tools in a modified, enhanced, or extended way for limited tasks such as calibration, trend detection, or data visualization. Examples: using chemometric models or improved statistical software."
+    "text": "Uses computational tools in a limited way (e.g. chemometric models or improved statistical software)"
    },
    {
     "lvl": 0,
-    "text": "Uses standard or routine data processing or software without digital enhancement. Conventional tools applied in a typical manner (e.g., basic Excel statistics or manual data handling)."
+    "text": "Uses standard or routine data processing or software (e.g. basic Excel statistics or manual data handling)"
    }
   ]
  },
  {
-  "n": 5,
-  "name": "Adaptability & Scalability",
-  "q": "How adaptable or scalable is the method for future AI, automation integration or application to new analytes or matrices?",
+  "n": "5",
+  "name": "Scalability and adaptability",
+  "q": "How easily can the method be scaled, adapted, or upgraded for new applications, technologies, analytes, or matrices?",
   "opts": [
    {
     "lvl": 2,
-    "text": "Designed for easy upgrade and integration (e.g. modular microfluidic device with API-ready control system)"
+    "text": "Designed for easy upgrade and integration (e.g. readily adapted to new analytes/matrices, AI/ML integration, or automated optimization with minimal modification)"
    },
    {
     "lvl": 1,
-    "text": "Adaptable with some modifications (e.g. analytical platform with partial scripting or remote access capability)"
+    "text": "Adaptable with some modifications (e.g. integration of AI or automation requires moderate adjustments, calibration of ML models, or minor hardware upgrades)"
    },
    {
     "lvl": 0,
-    "text": "Not adaptable, requires redesign (e.g. manual titration setup with no electronic interface)"
+    "text": "Not adaptable; requires redesign (e.g. relies on conventional manual steps, rigid instrumentation, or fixed parameters that cannot easily accommodate new technologies)"
    }
   ]
  },
  {
-  "n": 6,
-  "name": "Novel Concept",
-  "q": "To what extent does the method introduce a novel concept, principle, or mechanism?",
+  "n": "6",
+  "name": "Concepts and approaches",
+  "q": "What is the degree of novelty of the concepts, approaches, mechanisms, or principles introduced by the method?",
   "opts": [
    {
     "lvl": 2,
-    "text": "Entirely new approach, principle, technology, or theoretical framework; investigates previously unexplored analytes or matrices; investigates previously unexplored analytes or matrices"
+    "text": "An entirely new approach, principle, technology, or theoretical framework (e.g. previously unexplored analytical concept or mechanism)"
    },
    {
     "lvl": 1,
-    "text": "Modifies an existing method in a meaningful way; extends method to new contexts (e.g., improved microfluidic assay for better throughput, modified SPE sorbent)."
+    "text": "Modifies an existing method in a meaningful way or extends it to new contexts (e.g. improved microfluidic assay for better throughput or modified analytical procedure)"
    },
    {
     "lvl": 0,
-    "text": "Routine normal application; applies an established method without significant change (e.g., standard ELISA)."
+    "text": "Routine application of an established method without significant change (e.g. conventional HPLC, GC, or LLE)"
    }
   ]
  },
  {
-  "n": 7,
-  "name": "Novel Reagents & Materials",
-  "q": "To what extent does the method utilize novel reagents, materials, or probes?",
+  "n": "7",
+  "name": "Materials/reagents",
+  "q": "What is the degree of novelty of the materials, reagents, probes, or other components used in the method?",
   "opts": [
    {
     "lvl": 2,
-    "text": "Uses completely new reagents, nanomaterials, or selective probes (e.g., graphene, nanostructures, NADES, carbon dots, MIPs, etc."
+    "text": "Uses completely new reagents, nanomaterials, or selective probes (e.g. graphene, nanostructures, carbon dots, MIPs, MOFs, NADES)"
    },
    {
     "lvl": 1,
-    "text": "Adapts known reagents or materials in a slightly innovative way (e.g., modified SPE sorbent)."
+    "text": "Adapts known reagents or materials in a slightly innovative way (e.g. modified SPE sorbent or functionalized material)"
    },
    {
     "lvl": 0,
-    "text": "Uses conventional materials or reagents (e.g. standard antibodies or common solvents like methanol, acetonitrile, etc.)"
+    "text": "Uses conventional materials or reagents (e.g. standard antibodies, conventional SPE sorbents, methanol, acetonitrile)"
    }
   ]
  },
  {
-  "n": 8,
-  "name": "Performance Gain",
-  "q": "To what extent does the method improve efficiency, throughput, or overall performance compared to existing methods?",
+  "n": "8",
+  "name": "Analytical performance",
+  "q": "How much does the method improve analytical performance compared with existing or conventional methods?",
   "opts": [
    {
     "lvl": 2,
-    "text": "Substantially faster, more reproducible and higher throughput than conventional methods"
+    "text": "Substantially improved performance (e.g. significantly higher sensitivity, faster analysis, higher throughput, or improved reproducibility)"
    },
    {
     "lvl": 1,
-    "text": "Moderate improvement in speed/ reproducibility, or throughput"
+    "text": "Moderate improvements in method performance (e.g. improved speed, sensitivity, throughput, or reproducibility)"
    },
    {
     "lvl": 0,
-    "text": "Comparable or worse performance/no significant gains"
+    "text": "Comparable or worse performance (e.g. no significant gains over existing methods)"
    }
   ]
  },
  {
-  "n": 9,
-  "name": "Interdisciplinarity",
-  "q": "To what extent does the method integrate knowledge from multiple scientific fields or foster interdisciplinary collaboration?",
+  "n": "9",
+  "name": "Interdisciplinary capabilities",
+  "q": "How effectively does the method integrate knowledge, technologies, or approaches from different scientific fields?",
   "opts": [
    {
     "lvl": 2,
-    "text": "Fully integrates two or more fields to create new capabilities or innovative approaches leading to genuine cross-field advancement. (e.g.,  Chemistry + Microfluidics → lab-on-a-chip systems; Biology + Materials Science → biosensors using nanomaterials; Analytical Chemistry + AI → predictive or adaptive data analysis)"
+    "text": "Fully integrates two or more fields to create new capabilities or innovative approaches (e.g. chemistry + microfluidics → lab-on-a-chip; biology + materials science → biosensors using nanomaterials; analytical chemistry + AI → predictive analysis)"
    },
    {
     "lvl": 1,
-    "text": "Uses a second field to support or enhance the method, but core analysis remains conventional (e.g.,  incorporating chemometrics to improve chromatographic interpretation; using engineering expertise for automated sampling)"
+    "text": "Uses a second field to enhance the method, but core analysis remains conventional (e.g. incorporating chemometrics to improve chromatographic interpretation)"
    },
    {
     "lvl": 0,
-    "text": "Stays within a single field with no meaningful integration (e.g., routine GC/HPLC, standard extraction procedure)"
+    "text": "Stays within a single field with no meaningful integration (e.g. routine GC or HPLC and standard extraction procedure)"
    }
   ]
  },
  {
-  "n": 10,
-  "name": "Green & White Chemistry",
-  "q": "To what extent does the analytical method consider the principles of green and white analytical chemistry and incorporate recognized evaluation metrics or indexes (e.g. AGREE, AGREEprep, MoGAPI, BAGI, RAPI)?",
+  "n": "10",
+  "name": "Consideration of GAC, WAC principles or metrics",
+  "q": "How extensively does the method consider GAC and WAC principles or use relevant metrics?",
   "opts": [
    {
     "lvl": 2,
-    "text": "Method applies all relevant green and white chemistry principles; systematically uses metrics/indexes (AGREE, AGREEprep, MoGAPI, BAGI, RAPI) to assess performance"
+    "text": "Considers multiple GAC and WAC principles and systematically uses recognized metrics/indices (e.g. AGREE, AGREEprep, MoGAPI, BAGI, RAPI)"
    },
    {
     "lvl": 1,
-    "text": "Method applies few principles; metrics/indexes may be used inconsistently (only 1 0r 2)."
+    "text": "Considers selected principles; one or two metrics or indices are used"
    },
    {
     "lvl": 0,
-    "text": "Method does not apply any green or white chemistry principle; metrics/indexes not used."
+    "text": "Does not consider GAC/WAC principles; no relevant metrics or indices are used"
    }
   ]
  }
